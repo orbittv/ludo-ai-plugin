@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="ludoBg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="ludoAccent" x1="64" y1="64" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer badge with >10% margin for Antigravity light & dark themes -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#ludoBg)" stroke="#A78BFA" stroke-width="6"/>
+  <!-- Stylized pixel-art sprite frame / game spark -->
+  <rect x="64" y="64" width="52" height="52" rx="8" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="140" y="64" width="52" height="52" rx="8" fill="url(#ludoAccent)"/>
+  <rect x="64" y="140" width="52" height="52" rx="8" fill="url(#ludoAccent)"/>
+  <rect x="140" y="140" width="52" height="52" rx="8" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Pixel character eyes inside top-left frame -->
+  <rect x="78" y="82" width="8" height="16" rx="2" fill="#4C1D95"/>
+  <rect x="94" y="82" width="8" height="16" rx="2" fill="#4C1D95"/>
+  <!-- Play / animation triangle inside bottom-right frame -->
+  <path d="M158 153L178 166L158 179V153Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ludo-ai": {
+      "command": "python",
+      "args": [
+        "-u",
+        "C:\\Users\\Dima\\.gemini\\config\\plugins\\ludo-ai\\scripts\\ludo_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "LUDO_API_KEY": ""
+      }
+    }
+  }
+}

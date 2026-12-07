@@ -1,0 +1,13 @@
+{
+  "name": "ludo-ai",
+  "displayName": "Ludo.ai Game Assets",
+  "version": "1.0.0",
+  "description": "Generate 2D game art, icons, backgrounds, animated spritesheets, 16-tile autotile sets, and remove backgrounds via the Ludo.ai API.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://ludo.ai",
+  "suggestedPrompts": [
+    "Используй LudoAI для генерации спрайтшита бегущего рыцаря в стиле 16-Bit Pixel",
+    "Сгенерируй через LudoAI тайлсет травы и песка (top-down) и сохрани в проект",
+    "Проверь статус подключения и баланс кредитов LudoAI"
+  ]
+}

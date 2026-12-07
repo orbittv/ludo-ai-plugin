@@ -1,0 +1,6 @@
+{
+  "api_key": "PASTE_YOUR_LUDO_API_KEY_HERE",
+  "base_url": "https://api.ludo.ai/api",
+  "default_output_dir": "C:/Users/Dima/.gemini/antigravity/scratch/ludo-assets",
+  "poll_timeout_sec": 600
+}
